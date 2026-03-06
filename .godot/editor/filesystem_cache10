@@ -1,0 +1,16 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1772761824
+::res://Scenes/::1772679132
+Main.tscn::PackedScene::-1::1772679080::0::1::::<><><>0<>0<><>::res://Scripts/Main.cs<>res://Scenes/Player.tscn<>res://UI/UI.tscn<>res://Scripts/SpawnManager.cs
+Obstacle.tscn::PackedScene::-1::1772594037::0::1::::<><><>0<>0<><>::res://Scripts/Obstacle.cs
+Player.tscn::PackedScene::-1::1772681288::0::1::::<><><>0<>0<><>::res://Scripts/Player.cs
+::res://Scripts/::1772680591
+AudioManager.cs::CSharpScript::7202068559951336965::1772680370::0::1::::<>Node<><>0<>0<><>::
+GameManager.cs::CSharpScript::1825834554933800277::1772681393::0::1::::<>Node<><>0<>0<><>::
+Main.cs::CSharpScript::7081961410925127947::1772677217::0::1::::<>Node3D<><>0<>0<><>::
+Obstacle.cs::CSharpScript::2624406668850182917::1772680955::0::1::::<>StaticBody3D<><>0<>0<><>::
+Player.cs::CSharpScript::5695122884066096518::1772677555::0::1::::<>CharacterBody3D<><>0<>0<><>::
+SpawnManager.cs::CSharpScript::5019926473907134332::1772680844::0::1::::<>Node3D<><>0<>0<><>::
+UIController.cs::CSharpScript::5956134610607373570::1772677594::0::1::::<>CanvasLayer<><>0<>0<><>::
+::res://UI/::1772679225
+UI.tscn::PackedScene::-1::1772679225::0::1::::<><><>0<>0<><>::res://Scripts/UIController.cs

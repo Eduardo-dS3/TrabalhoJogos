@@ -1,0 +1,17 @@
+D:\TrabalhoJogos\.godot\mono\temp\bin\Debug\EndlessRunner3D.deps.json
+D:\TrabalhoJogos\.godot\mono\temp\bin\Debug\EndlessRunner3D.runtimeconfig.json
+D:\TrabalhoJogos\.godot\mono\temp\bin\Debug\EndlessRunner3D.dll
+D:\TrabalhoJogos\.godot\mono\temp\bin\Debug\EndlessRunner3D.pdb
+D:\TrabalhoJogos\.godot\mono\temp\bin\Debug\GodotSharp.dll
+D:\TrabalhoJogos\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\EndlessRunner3D.csproj.AssemblyReference.cache
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\EndlessRunner3D.GeneratedMSBuildEditorConfig.editorconfig
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\EndlessRunner3D.AssemblyInfoInputs.cache
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\EndlessRunner3D.AssemblyInfo.cs
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\EndlessRunner3D.csproj.CoreCompileInputs.cache
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\EndlessR.DE74B698.Up2Date
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\EndlessRunner3D.dll
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\refint\EndlessRunner3D.dll
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\EndlessRunner3D.pdb
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\EndlessRunner3D.genruntimeconfig.cache
+D:\TrabalhoJogos\.godot\mono\temp\obj\Debug\ref\EndlessRunner3D.dll
